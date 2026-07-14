@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://valormethod.us/</loc><priority>1.0</priority></url>
-  <url><loc>https://valormethod.us/method.html</loc><priority>0.8</priority></url>
-  <url><loc>https://valormethod.us/services.html</loc><priority>0.9</priority></url>
-  <url><loc>https://valormethod.us/membership.html</loc><priority>0.9</priority></url>
-  <url><loc>https://valormethod.us/results.html</loc><priority>0.6</priority></url>
-  <url><loc>https://valormethod.us/about.html</loc><priority>0.6</priority></url>
-  <url><loc>https://valormethod.us/contact.html</loc><priority>0.7</priority></url>
-  <url><loc>https://valormethod.us/faq.html</loc><priority>0.7</priority></url>
+  <url><loc>https://valormethod.us/method</loc><priority>0.8</priority></url>
+  <url><loc>https://valormethod.us/services</loc><priority>0.9</priority></url>
+  <url><loc>https://valormethod.us/membership</loc><priority>0.9</priority></url>
+  <url><loc>https://valormethod.us/results</loc><priority>0.6</priority></url>
+  <url><loc>https://valormethod.us/about</loc><priority>0.6</priority></url>
+  <url><loc>https://valormethod.us/contact</loc><priority>0.7</priority></url>
+  <url><loc>https://valormethod.us/faq</loc><priority>0.7</priority></url>
   <url><loc>https://valormethod.us/insights/</loc><priority>0.8</priority></url>
-  <url><loc>https://valormethod.us/insights/understanding-peptides.html</loc><priority>0.7</priority></url>
-  <url><loc>https://valormethod.us/insights/dangers-of-visceral-fat-in-men.html</loc><priority>0.7</priority></url>
-  <url><loc>https://valormethod.us/insights/why-strength-training-is-king.html</loc><priority>0.7</priority></url>
-  <url><loc>https://valormethod.us/insights/why-nutrition-is-imperative-on-glps.html</loc><priority>0.7</priority></url>
-  <url><loc>https://valormethod.us/insights/metabolic-dysfunction-in-veterans.html</loc><priority>0.7</priority></url>
-  <url><loc>https://valormethod.us/insights/recovery-modalities.html</loc><priority>0.7</priority></url>
+  <url><loc>https://valormethod.us/insights/understanding-peptides</loc><priority>0.7</priority></url>
+  <url><loc>https://valormethod.us/insights/dangers-of-visceral-fat-in-men</loc><priority>0.7</priority></url>
+  <url><loc>https://valormethod.us/insights/why-strength-training-is-king</loc><priority>0.7</priority></url>
+  <url><loc>https://valormethod.us/insights/why-nutrition-is-imperative-on-glps</loc><priority>0.7</priority></url>
+  <url><loc>https://valormethod.us/insights/metabolic-dysfunction-in-veterans</loc><priority>0.7</priority></url>
+  <url><loc>https://valormethod.us/insights/recovery-modalities</loc><priority>0.7</priority></url>
 </urlset>
